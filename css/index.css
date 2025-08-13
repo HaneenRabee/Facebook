@@ -1,0 +1,184 @@
+* {
+  margin: 0rem;
+  padding: 0rem;
+  box-sizing: border-box;
+}
+.container {
+  height: 100vh;
+  background-color: #f2f8ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main {
+  height: 60%;
+  width: 80%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-start;
+}
+
+span {
+  display: block;
+}
+
+.left {
+  padding-top: 4rem;
+}
+.left p {
+  margin-top: 1rem;
+  color: rgb(95, 95, 95);
+  font-size: 1.5rem;
+}
+
+.left h1 {
+  color: #1877f2;
+  font-size: 3.5rem;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30%;
+}
+
+.form {
+  width: 100%;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px gray;
+  margin-bottom: 1rem;
+}
+.up {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  margin-bottom: 1.7rem;
+}
+.inp {
+  padding: 0.8rem;
+  border: 1px solid #ccd0d5;
+  border-radius: 6px;
+  width: 100%;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: 0 0 4px #4380d1;
+}
+.up label {
+  display: flex;
+  gap: 0.5em;
+  color: #1877f2;
+  font-weight: bold;
+}
+
+.up button {
+  background: #1877f2;
+  color: white;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #1877f2;
+}
+.up button:hover {
+  background: #106adf;
+  border: 1px solid #106adf;
+  transform: scale(0.9);
+}
+.down {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: #1877f2;
+}
+
+.line {
+  width: 90%;
+  height: 1px;
+  background-color: rgb(179, 179, 179);
+}
+
+.down button {
+  background: #42b72a;
+  color: white;
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #42b72a;
+  font-weight: bold;
+}
+
+.down button:hover {
+  background: #1d7d0a;
+  border: 1px solid #1d7d0a;
+  transform: scale(0.9);
+}
+
+.parag {
+  display: inline-block;
+  color: #1877f2;
+}
+.right p {
+  color: gray;
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  .container{
+    height: auto;
+  }
+  .main {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+  }
+
+  .left {
+    text-align: center;
+  }
+  .left h1 {
+    font-size: 3rem;
+  }
+
+  .left p {
+    font-size: 1.3rem;
+  }
+  .right {
+    width: 60%;
+  }
+}
+
+@media screen and (max-width: 640px) {
+   .container{
+    height: auto;
+  }
+  .main {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    width: 100%;
+  }
+
+  .left {
+    text-align: center;
+  }
+  .left h1 {
+    font-size: 3rem;
+  }
+
+  .left p {
+    font-size: 1.3rem;
+  }
+  .right {
+    width: 80%;
+  }
+}
